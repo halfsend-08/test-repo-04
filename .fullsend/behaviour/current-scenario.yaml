@@ -1,0 +1,24 @@
+ops:
+    - description: Emit retro JSON
+      op: write_fixture
+      args: output/agent-result.json, fixtures/retro/proposal.json
+      content: |
+        {
+          "summary": "Behaviour smoke: retro filed one proposal.",
+          "proposals": [
+            {
+              "target_repo": "halfsend-08/test-repo-04",
+              "title": "Behaviour retro proposal for #1",
+              "what_happened": "A behaviour scenario dispatched retro on issue #1.",
+              "what_could_go_better": "Nothing; this proposal is emitted by the scripted retro run.",
+              "proposed_change": "None. The behaviour suite closes this issue at cleanup.",
+              "validation_criteria": "The behaviour scenario finds this issue labeled ready-for-triage.",
+              "related_issues": {
+                "searched": [
+                  "behaviour retro proposal",
+                  "scripted retro run"
+                ]
+              }
+            }
+          ]
+        }
